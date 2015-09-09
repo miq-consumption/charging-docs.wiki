@@ -10,7 +10,7 @@ When trying to generate a bill, it is necessary to fulfill some steps:
 * Payment (yes, that part)
 * Collections (you nasty boy)
 
-#Metering:#
+##Metering:##
 The first thing you need in any charging process is to have the information available for charging. Thus you need to measure what you want to charge. Sometimes, information for the elemnt is generated at different levels. For instance,
 
     All the information has to be tagged and time-labeled so it can be identified afterwards. You need to be able to repeat the process with the information stored in the database about the element.
@@ -21,7 +21,7 @@ The first thing you need in any charging process is to have the information avai
     Although standards exist, they don’t cover all the data needed and are extended. Some elements follow its own format, that is not standard
     Information can be text or binary
 
-#Mediation#
+##Mediation##
 Once information has been received from the different service elements, that information need to be preprocessed and cleansed. As we described in Metering, sometimes different sources of information are using formats and frequencies that differ one from another. In some other situations, user id are different and need to be normalized.
 
 For that reasons, there are some preprocessing that needs to be done on the input data:
@@ -30,7 +30,7 @@ For that reasons, there are some preprocessing that needs to be done on the inpu
     Delete redundant information (i.e. if you have received the same data from different elements, you can discard some of the redundant data)
     Corelate different sources of information (identifying that a service is being deployed in a hardware element and adding that data to the CDR)
 
-#Guiding#
+##Guiding##
 In order to select a rate, you need to identify the customer. In this step the customer is identified, including organizations he belong to, and all other information needed. Key in multi-tenant, multi-input environments where user ids can be different on different data sources.
 Users can be multiple, because different parts of the system are rated to different users, or basically because you need to generate more than one rate for differnt users depending on their hierarchy. For instance, wholesale and retail charges defined in the same element would need to define two users/rates and calculate charges twice.
 The complexity of this step will define what associations can you do.
@@ -42,7 +42,7 @@ Rate tables are recovered at this step, identifying what rate is associated to e
     Depending on business model (wholesale, retail ,VAS)
     Depending on time, date (to take into account changes of tariffs)
 
-#Rating#
+##Rating##
 So we need to put a rate to the events and sessions to calculate charges accrued. It is necessary to use the information gathered and process it. We have the identification of the user(s) involved in the event, and we have recovered the tariffs for the user, now we are prepared to put them together:
 
 The first step would be to calculate "gross rates", for each tariff table and each party involved. For instance, you can rate for a session, charges and costs are calculated for the end user, the organization, the provider (wholesale), etc. And those charges and discounts are separately added to the users profiles.
@@ -69,7 +69,7 @@ Rating can be complex:
     It is time-bounded: rating done this year is different that rating done last year and next year)
     Different accounts can be rated different parts of the service
 
-#Billing#
+##Billing##
 A bill is produced every billing cycle. A bill cycle is flexible, normally a month, but can be defined as a week, bi-monthly, quaterly, etc. The start day of each bill can be fixed or different, allowing one or several billing cycles to be present in the system:
 When a bill is produced, several things happen:
 
@@ -83,7 +83,7 @@ When a bill is produced, several things happen:
     P/L reporting is done
 
 In some countries, this kind of system needs to have pre and post processing because of legal requirements. Out of scope...
-#Invoicing#
+##Invoicing##
 The bill has to presented in a format that is legally bounding. So you get all the information on the bill and add customer information, customer premises, invoice number, etc
 You can generate different types of invoice:
 
@@ -94,7 +94,7 @@ At the end of this process, the customer will have an invoice, with an amount to
 
 For complex systems, there must be a way to dispute charges, when the user is not happy with some of the charges, or the amounts. Whenever a dispute is accepted, you need to record the original amount, the reason for dispute, the status while is being investigated, and the result of it (accepted or denied, and the new charge). Sometimes a dispute will trigger a re-rating (the problem was in the rating table so let's rate for everything again with the updated one)
 In some countries all the process is legally supervised (in Portugal, invoices has to be digitally signed so no change can be done after issuing them, and the process has to be certified by the government)
-#Payment#
+##Payment##
 The process of paying the bill.
 It has to be integrated with a payment system (Credit Card, PO, Debit Card, Wire Transfer, Invoice Payment, etc)
 There are some concepts to take into account:
@@ -102,7 +102,7 @@ prepaid/postpaid: A postpaid system is charged after the fact, so the CMP record
 Installments. Some customer do not pay or can't pay the bill in one time, and they split it in several items. In this case, financially you need to treat it differently
 
 Payments are out of scope for this project
-#Collections#
+##Collections##
 Sometimes the customers don’t pay, and you have to collect the payment in a separate process.
 Again, can be heavily restricted by government, and is quite complex, a workflow on its own, and out of scope for this project.
 Batch / Pre-paid / Thresholds
@@ -113,5 +113,5 @@ Real-time: some policy element is aware of the costs of the services and the mon
 Near-real-time: the processing is done in batch mode, but frequency is very high (each 1 minutes).
 
 Real-time can be done in two ways: with a real-time protocol like Diameter CCA, or just processing CDR in near-real time. In the second case, there is a chance of providing services for some time until the CDR is processed and the system understands that the user can't continue using the services.
-#Advice of Charge#
+##Advice of Charge##
 AoC: a service stating the real price to be paid by the customer taking into account its specific rating and discounts (i.e. how much would cost this service if I ask 5 of them today)
