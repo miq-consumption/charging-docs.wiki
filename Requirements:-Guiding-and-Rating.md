@@ -1,0 +1,143 @@
+ Guiding, Rating
+IUC8 - Associate rating to user / group
+
+As an administrator, I need to be able to associate rates to a group of users. The associated rate is the only one applied to the group of users.
+
+Demo 1 - The administrator associates a defined rate to a group of users. This rate is applied to all the users in the group (Including groups with only one member).
+
+Demo 2 - The administrator associates a rate to a subgroup of an already defined group of users and the rate applied to them is the last one associated.
+
+Demo 3 - The user can be rated based on different rates, one specific for him, another shared with a group. The higher priority one is selected.
+
+Demo 4. The administrator selects a group, tag or user id and associate a tariff to it. A message is shown if some of the groups/accounts has already a tariff associated to it.
+
+IUC9 - Annually/Monthly/weekly/daily billing
+
+As a system administrator I want to select how often the application generates bills (Annually, monthly, weekly, daily…)
+
+Demo 1 - The administrator can select the bill frequency amongst different options. The bills are generated with the selected frequency.
+
+Demo 2 - Each cycle for all configured users the accumulated charges are added to generate a bill. Billing time discounts are applied in this stage.
+IUC10 - Billing time discounts
+
+As a system administrator I want to apply discounts that will be applied to the bill and correctly displayed. The discounts may be applied to individual services or to the total cost.
+
+Demo 1 - The administrator can add a new discount, associate it to a service or to the total amount. The discount rate is applied correctly and it is displayed in the generated bill.
+
+Specifically business discounts, tiered discounts, rappels,  should be supported. Other discounts should be evaluated (like cross-product discounts)
+
+
+
+IUC12 - Currency management
+
+As an administrator, I want different currencies to be defined in the system:
+
+    System currency: the currency to be used for accumulating charges
+
+    User currency: the currency to be used to display billing to the customer
+
+    Service currency: the currency used to define the service
+
+Currency exchange need to be defined by time period. There is no rebilling (no change of tariff applied if currencies or tariffs are updated)
+
+As a user, I want to be able to select the currency to be displayed in reports and bills.
+
+Demo 1 - The administrator can define the system and service currency and operations and results are displayed accordingly.
+
+Demo 2 - The user can select the user currency to be displayed in the application. The currency translation is done accordingly to the currency exchange rate defined in the system. If the exchange rate is not defined, the charges are shown as two different rates applied, and not a sum of both of them.
+
+IUC13 - Wholesale / retail
+
+In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), you need to be able to:
+
+    Create two different rate plans/tariffs/discounts (wholesale + retail)
+
+    Assign different rates planes to different users
+
+    Create two rate tables / one per user. Each one will reflect the costs and income of the user (wholesale/retail)
+
+    Create two bills / show two reports
+
+    Generate different non-legal invoices (one per customer)
+
+Wholesale user should be able to see their retail users bills to help them when a questions around billing is raised.
+
+IUC15 - Rate definition
+
+Rates can be defined using different characteristics:
+
+Rates can be positive or negative.
+
+    Flat rate: a rate is defined based on the following calculation:
+
+        Fixed + Variable*Time
+
+        Variable is a modified version of any parameter of the service (resource, amount,etc)
+
+    Tiered rate: the rate varies depending on an additional parameter. For instance:
+
+        Memory:
+
+            512 MB = 0.010€/month, minimum step 1 day
+
+            1024 MB= 0.018€/month, minimum step 1 day
+
+            2048 MB= 0.035€/month, minimum step 1 day
+
+        CPU:
+
+            1-4  vCPU=5€/month/cpu minimum step 1 day
+
+            5-8 vCPU =4€/month/cpu minimum step 1 day
+
+            1-4 vCPU=3.5€/month/cpu minium step full month
+
+        Accumulated elements:
+
+            CPU tariff A when account has less or equal than 10 instances, tariff B when account has more than 10 instances
+
+    Double measure rate:
+
+        A rate can increase/decrease two measures. (i.e. to be able to charge per user and allow discounting)
+
+Applicability:
+
+    Wholesale
+
+    Retail
+
+    Parts of the rate to be applied to the group, and parts to the user
+
+A rate can be applied at the same time to several paying parties:
+
+    Wholesale and retail are processed at the same time for the same events. (should wholesale worker be differentiated?)
+
+    What do we do with VAS?
+
+All this rates should be supported:
+
+https://aws.amazon.com/es/ec2/pricing/
+
+https://cloud.google.com/compute/pricing
+
+http://azure.microsoft.com/en-us/pricing/
+
+IUC16 - Being able to rate different levels
+
+As an administrator, I want to be able to rate at different levels for any domain:
+
+    Envelope (i.e. what has been asked for in the request, CPU, etc)
+
+    Usage
+
+    Service
+
+    Management
+
+    Containers
+
+    Stacks
+
+    Additional services
+
+Demo 1 - The user asks for a service in a new domain, where U&C is not configured. A tariff is applied to the envelope and only those options available are reflected.
