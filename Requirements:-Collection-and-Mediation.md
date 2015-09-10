@@ -5,11 +5,11 @@ As an administrator, the customer will be able to choose which information will 
 
 For each data source, administrator can select how to measure it (event, by Mhz, by time, by number, speed).
 
-Demo 1 -The administrator goes to the showback configuration field in the interface. He then chooses internal information as a data source and is presented with a list of elements that can be used for charging. Defaults fields to be used for reports. (tags, CPU, server type, system administration, storage (DASD)). User can select or deselect between those fields those that will be presented in rating/showback.
+* Demo 1 -The administrator goes to the showback configuration field in the interface. He then chooses internal information as a data source and is presented with a list of elements that can be used for charging. Defaults fields to be used for reports. (tags, CPU, server type, system administration, storage (DASD)). User can select or deselect between those fields those that will be presented in rating/showback.
 
-Demo 2 - By default, the application shows the last configuration selected by the user.
+* Demo 2 - By default, the application shows the last configuration selected by the user.
 
-Demo 3 - The user can configure for each data source type, the options for measurement (i.e event, Mhz, time, number of occurrences, speed of CPU, etc)
+* Demo 3 - The user can configure for each data source type, the options for measurement (i.e event, Mhz, time, number of occurrences, speed of CPU, etc)
 
 
 ##IUC3 - Choose output frequency##
@@ -49,11 +49,11 @@ Demo 1 - The application displays a menu with different fields that can be selec
 
 Following IU1. The user will be able to generate custom items to be charged upon (i.e. support case), and generate events based on them
 
-Demo 1 - The user is capable  creating a new charging element
+* Demo 1 - The user is capable  creating a new charging element
 
-Demo 2 - The user can select that element for charging
+* Demo 2 - The user can select that element for charging
 
-Demo 3 - The custom item is included in the export file and showback data
+* Demo 3 - The custom item is included in the export file and showback data
 
 
 
