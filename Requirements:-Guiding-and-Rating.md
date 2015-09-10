@@ -11,7 +11,7 @@ As an administrator, I need to be able to associate rates to a group of users. T
 
 * _Demo 4_. The administrator selects a group, tag or user id and associate a tariff to it. A message is shown if some of the groups/accounts has already a tariff associated to it.
 
-#IUC9 - Annually/Monthly/weekly/daily billing#
+##IUC9 - Annually/Monthly/weekly/daily billing##
 
 As a system administrator I want to select how often the application generates bills (Annually, monthly, weekly, daily…)
 
@@ -49,21 +49,15 @@ As a user, I want to be able to select the currency to be displayed in reports a
 In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), you need to be able to:
 
     Create two different rate plans/tariffs/discounts (wholesale + retail)
-
     Assign different rates planes to different users
-
     Create two rate tables / one per user. Each one will reflect the costs and income of the user (wholesale/retail)
-
     Create two bills / show two reports
-
     Generate different non-legal invoices (one per customer)
-
 Wholesale user should be able to see their retail users bills to help them when a questions around billing is raised.
 
 ##IUC15 - Rate definition##
 
 Rates can be defined using different characteristics:
-
 Rates can be positive or negative.
 
     Flat rate: a rate is defined based on the following calculation:
