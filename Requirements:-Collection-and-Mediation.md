@@ -64,3 +64,9 @@ Following UI1. The administrator can select external data sources (not from CF),
 The external data sources needs to be configured, to know what fields are used in an example file, and how those fields are matched against the internal representation.
 
 There must be some way to match users with the external data sources.
+
+##IUC10. Define measurement types##
+As an adiminstrator, I want to be able to define new measurements and their relationship.
+For instance:
+I want to be able to measure in MB, and I relate that to KB and B.
+I can also measure in MiB, KiB.
