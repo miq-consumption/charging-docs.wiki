@@ -59,6 +59,7 @@ Wholesale user should be able to see their retail users bills to help them when 
 
 Rates can be defined using different characteristics:
 Rates can be positive or negative.
+Rate definition includes a minimum step.
 
     Flat rate: a rate is defined based on the following calculation:
 
