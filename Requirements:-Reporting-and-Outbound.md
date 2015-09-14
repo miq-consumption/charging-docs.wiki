@@ -83,6 +83,13 @@ As a user and administration, I would like to be able to create a group of repor
 * _Demo 1_. As a manager, I want to be able to create similar reports for all the employees in my team.
 * _Demo 2_. As a service provider, I want to be able to create reports so when new customers are created the report is automatically added, or it is easy to do.
 
+##CUC16. Create reports that include more than one concept##
+Currently, you can only rate based on tags, etc. However, sometimes is important to being able to define different rates for different elements, and group them together. MiQ should allow rates to be defined as a group of different tariffs.
+Customer would like the ability to have a chargeback reports calculate multiple tags as one (add one rate to another). They have VMs with multiple disks that are on different tiered storages but can't run a report that calculates the full details of that VM (since the disks are different rates). The user has to create multiple reports in order to add the total of one VM which is very confusing and cumbersome.
+
+*_Demo 1_. As a user, I want to be able to tag by different tags and sum up the rates. For instance, I could charge by storage and CPU at the same time
+*_Demo 2_. As a user, I want to be able to define different storage tiers and get a report for all the tiers together as a single report
+
 ##NUC1 - Choose export format##
 
 As a system administrator, I can select the output format of the files to be exported.
