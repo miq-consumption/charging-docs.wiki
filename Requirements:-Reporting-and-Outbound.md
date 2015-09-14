@@ -4,7 +4,7 @@
 
 As a user, I want to be able to define reports of the charges accrued, as any other report on the system. Reports for monthly billing are generated monthly (as a bill)
 
-Demo 1 - The user selects a report on chargeback to be created. He also selects the report is generated every day.
+* _Demo 1_ - The user selects a report on chargeback to be created. He also selects the report is generated every day.
 
 User report is generated with the selected frequency and shown to the user in the standard way.
 
@@ -15,13 +15,13 @@ As a user, I want to be able to define report of the charges accrued, as the bil
 
 As a user, I want to be able to know how much a service will cost me (with or without discounts), an API call will let me know for my user which tariff is used.
 
-Demo 1- The user has a defined tariff, ask for the service charge, it is shown in the service definition.
+* _Demo 1_- The user has a defined tariff, ask for the service charge, it is shown in the service definition.
 
-Demo 2 - The user asks for a parametrized service (with 5-10 VM), a charge is shown
+* _Demo 2_ - The user asks for a parametrized service (with 5-10 VM), a charge is shown
 
-Demo 3 - The user asks for a price on a service, he has not defined any service, but the group he belongs to has a price definition. He is shown the price for the group
+* _Demo 3_ - The user asks for a price on a service, he has not defined any service, but the group he belongs to has a price definition. He is shown the price for the group
 
-Demo 4 - The user asks for a price on a service, he has not defined any service, but the group he belongs to has a price definition. He is not shown the price because he doesn’t have permissions for that.
+* _Demo 4_ - The user asks for a price on a service, he has not defined any service, but the group he belongs to has a price definition. He is not shown the price because he doesn’t have permissions for that.
 ##CUC4 - Bill Generation##
 
 As a user, I want to be able to see an bill with the billing time discounts. With a watermark explaining that the invoice is only informative and has no legal binding. A pdf can be generated.
@@ -43,11 +43,11 @@ Charges billed are considered fix. Charges non-billed are not considered fix as 
 
 * _Demo 3_ - The administrator sets up a soft limit 1 at 50% of the budget. When the user reaches the 50% of the threshold an event is raised and an email is sent to the customer explaining the fact.
 
-Demo 4 - The administrator sets up a soft limit at 120% of the target. When the monthly expenses reach 120% of the budget for the month, an event is raised explaining that fact.
+* _Demo 4_ - The administrator sets up a soft limit at 120% of the target. When the monthly expenses reach 120% of the budget for the month, an event is raised explaining that fact.
 
-Demo 5 - The administrator sets up a soft limit at 100% of the threshold. A differnt message is sent explaining the fact to the user.
+* _Demo 5_ - The administrator sets up a soft limit at 100% of the threshold. A differnt message is sent explaining the fact to the user.
 
-Demo 6 - The administrator sets up a hard limit at 200% of the threshold (or at 100.000$). When the user reaches that level of expense, all services are stopped and no other service is allowed (i.e quota is set to 0 or similar)
+* _Demo 6_ - The administrator sets up a hard limit at 200% of the threshold (or at 100.000$). When the user reaches that level of expense, all services are stopped and no other service is allowed (i.e quota is set to 0 or similar)
 
 
 ##CUC10 - Balance statement##
@@ -57,9 +57,9 @@ CUC11 - Hierarchy definition
 
 As a user, I want to be able to define the hierarchy of my company, so charges are presented and accrued at different levels.
 
-Demo 1 - The user defines different users in his group to be part of a department, that information is used to show all their charges together. Several levels in hierachy are possible.
+* _Demo 1_ - The user defines different users in his group to be part of a department, that information is used to show all their charges together. Several levels in hierachy are possible.
 
-Demo 2 - The department level is shown one bill, where discounts are done with all the charges from the different account. The user is shown an invoice for this charges. The administrator can define whether the charges in the user are shown with the real discount or with the user discount.
+* _Demo 2_ - The department level is shown one bill, where discounts are done with all the charges from the different account. The user is shown an invoice for this charges. The administrator can define whether the charges in the user are shown with the real discount or with the user discount.
 ##CUC12 - Define billing cycle##
 
 As a user, I want to define my billing cycle:
@@ -78,35 +78,40 @@ Events should be generated automatically when thresholds are surpassed. Currentl
 ##CUC14. Visibility of reports##
 As a user, I want to be able to see different reports for the same events. For instance, wholesale, provider and consumer should be able to see accrued charges for users, visibility should be done in alignment with others
 
+##CUC15. Create several reports at the same time##
+As a user and administration, I would like to be able to create a group of reports related in a single interface:
+* _Demo 1_. As a manager, I want to be able to create similar reports for all the employees in my team.
+* _Demo 2_. As a service provider, I want to be able to create reports so when new customers are created the report is automatically added, or it is easy to do.
+
 ##NUC1 - Choose export format##
 
 As a system administrator, I can select the output format of the files to be exported.
 
-Demo 1 - The administrator chooses between those fields available for charging and selects how they will be mapped to the output format.
+* _Demo 1_ - The administrator chooses between those fields available for charging and selects how they will be mapped to the output format.
 
 i.e. User id -> capitalize → user_id
 
 
-Demo 2. The user can change the name of the output fields
+* _Demo 2_. The user can change the name of the output fields
 
 When generating the output field, the administrator can decide header and footer of the file, and within it the name of the columns
 
 
-Demo 3. The user can select the format of the name of the output file
+* _Demo 3_. The user can select the format of the name of the output file
 
 
-Demo 4. THe user can select the output format (xls, csv, xml, json, binary, etc), and the options within (csv can be separated by commas, colon, semi-colons, tabs, etc)
+* _Demo 4_. THe user can select the output format (xls, csv, xml, json, binary, etc), and the options within (csv can be separated by commas, colon, semi-colons, tabs, etc)
 ##NUC2- Export data to external system##
 
 The administrator has selected to output csv files every hour. He then selects the method to export the data and push it to the external system.
 
-Demo 1. The user selects ftp to an external system. He enters user and password for the ftp server. He can also choose to do upload in 2 phases (first you copy it to a stage area, then the file is moved to the final area in one step)
+* _Demo 1_. The user selects ftp to an external system. He enters user and password for the ftp server. He can also choose to do upload in 2 phases (first you copy it to a stage area, then the file is moved to the final area in one step)
 
-Demo 2. The configuration of export systems is retrieved and updated.
+* _Demo 2_. The configuration of export systems is retrieved and updated.
 
-Demo 3. The user chooses to send an XML file via email.
+* _Demo 3_. The user chooses to send an XML file via email.
 
-Demo 4. The user chooses both email and ftp for exporting.
+* _Demo 4_. The user chooses both email and ftp for exporting.
 ##NUC3 - CDR file generation##
 
 As an administrator, I want CDR files to be generated in the proper format, with the proper information, in a timeline manner.
