@@ -70,3 +70,4 @@ As an administrator, I want to be able to define new measurements and their rela
 For instance:
 I want to be able to measure in MB, and I relate that to KB and B.
 I can also measure in MiB, KiB.
+* Demo 1 - The user can modify the measurement units yaml file graphically
