@@ -61,13 +61,13 @@ Rates can be defined using different characteristics:
 Rates can be positive or negative.
 Rate definition includes a minimum step.
 
-    Flat rate: a rate is defined based on the following calculation:
+    - Flat rate: a rate is defined based on the following calculation:
 
-        Fixed + Variable*Time
+            Fixed + Variable*Time
 
         Variable is a modified version of any parameter of the service (resource, amount,etc)
 
-    Tiered rate: the rate varies depending on an additional parameter. For instance:
+    - Tiered rate: the rate varies depending on an additional parameter. For instance:
 
         Memory:
 
@@ -81,13 +81,18 @@ Rate definition includes a minimum step.
 
             1-4  vCPU=5€/month/cpu minimum step 1 day
 
-            5-8 vCPU =4€/month/cpu minimum step 1 day
+            5-8  vCPU =4€/month/cpu minimum step 1 day
 
-            1-4 vCPU=3.5€/month/cpu minium step full month
+            1-4  vCPU=3.5€/month/cpu minium step full month
 
         Accumulated elements:
 
-            CPU tariff A when account has less or equal than 10 instances, tariff B when account has more than 10 instances
+            CPU tariff A when account has less or equal than X instances, tariff B when account has more than X instances. 
+
+            Example:
+               Tier 1: 1-5 CPU rate = 4€/CPU/Month
+               Tier 2: 6-10 CPU rate = 3.5€/CPU/Month
+               Tier 3: 11-Infinite CPU rate = 3.0 €/CPU/Month
 
     Double measure rate:
 
