@@ -5,61 +5,61 @@ As an administrator, the customer will be able to choose which information will 
 
 For each data source, administrator can select how to measure it (event, by Mhz, by time, by number, speed).
 
-* Demo 1 -The administrator goes to the showback configuration field in the interface. He then chooses internal information as a data source and is presented with a list of elements that can be used for charging. Defaults fields to be used for reports. (tags, CPU, server type, system administration, storage (DASD)). User can select or deselect between those fields those that will be presented in rating/showback.
+* _Demo 1_ -The administrator goes to the showback configuration field in the interface. He then chooses internal information as a data source and is presented with a list of elements that can be used for charging. Defaults fields to be used for reports. (tags, CPU, server type, system administration, storage (DASD)). User can select or deselect between those fields those that will be presented in rating/showback.
 
-* Demo 2 - By default, the application shows the last configuration selected by the user.
+* _Demo 2_ - By default, the application shows the last configuration selected by the user.
 
-* Demo 3 - The user can configure for each data source type, the options for measurement (i.e event, Mhz, time, number of occurrences, speed of CPU, etc)
+* _Demo 3_ - The user can configure for each data source type, the options for measurement (i.e event, Mhz, time, number of occurrences, speed of CPU, etc)
 
 
 ##IUC3 - Choose output frequency##
 
 As an administrator, I can select how often the information is updated.
 
-    For internal showback and representation (fine graining)
+1.For internal showback and representation (fine graining)
 
-    For export file generation
+2.For export file generation
 
 Generation of CDR should be possible in near-real-time (less than 1 minute), and other options (hourly, weekly, monthly, etc)
 
-Demo 1. The user decides to configure charging data information to be populated every hour, and CDR files to be generated every 24h.
+* _Demo 1_. The user decides to configure charging data information to be populated every hour, and CDR files to be generated every 24h.
 ##IUC5 - Correlation##
 
 The user can define a hierarchy within the database of manageiq. Output file includes correlation ids (i.e. all the information is marked with a higher level id to be able to put the information together).
 
-Demo 1. VM is identified with the unique service ID. Two CDR are created, and both are identified with a shared id.
+* _Demo 1_. VM is identified with the unique service ID. Two CDR are created, and both are identified with a shared id.
 
 ##IUC6 - Support for sessions and events##
 
 As a user, I can be charged by events (i.e. configuration changes, creation of elements, support cases), or sessions (VM monthly, service annually)
 
-Demo 1. The user is charged a one time event
+* _Demo 1_. The user is charged a one time event
 
 The user asks for a VM and is charged by it independently of the duration of the service (i.e. perpetual license cost)
-Demo 2. The user is charged a recurring charge (every month), the service continues
+* _Demo 2_. The user is charged a recurring charge (every month), the service continues
 
 
-##ICU7. Choose data sources from database##
+##IUC7. Choose data sources from database##
 
 As IU1. User can select from most elements in the database those to be charged upon.
 
-Demo 1 - The application displays a menu with different fields that can be selected by the user to be shown in the billing report. The default fields are initially selected.
+* _Demo 1_ - The application displays a menu with different fields that can be selected by the user to be shown in the billing report. The default fields are initially selected.
 
 ##IUC8. Generation of custom items##
 
-Following IU1. The user will be able to generate custom items to be charged upon (i.e. support case), and generate events based on them
+**Following IU1**. The user will be able to generate custom items to be charged upon (i.e. support case), and generate events based on them
 
-* Demo 1 - The user is capable  creating a new charging element
+* _Demo 1_ - The user is capable  creating a new charging element
 
-* Demo 2 - The user can select that element for charging
+* _Demo 2_ - The user can select that element for charging
 
-* Demo 3 - The custom item is included in the export file and showback data
+* _Demo 3_ - The custom item is included in the export file and showback data
 
 
 
 ##IUC9. Include charging data from external systems##
 
-Following UI1. The administrator can select external data sources (not from CF), that will be used for charging (i.e. get charging information from a firewall and integrate it in CF). Specifically, it should be possible to integrate data from other PaaS
+**Following UI1**. The administrator can select external data sources (not from CF), that will be used for charging (i.e. get charging information from a firewall and integrate it in CF). Specifically, it should be possible to integrate data from other PaaS
 
 The external data sources needs to be configured, to know what fields are used in an example file, and how those fields are matched against the internal representation.
 
@@ -70,4 +70,4 @@ As an administrator, I want to be able to define new measurements and their rela
 For instance:
 I want to be able to measure in MB, and I relate that to KB and B.
 I can also measure in MiB, KiB.
-* Demo 1 - The user can modify the measurement units yaml file graphically
+* _Demo 1_ - The user can modify the measurement units yaml file graphically
