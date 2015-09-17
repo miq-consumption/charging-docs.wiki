@@ -53,7 +53,8 @@ Charges billed are considered fix. Charges non-billed are not considered fix as 
 ##CUC10 - Balance statement##
 
 As a user, I want to be able to know my balance statement (how much debt I have accrued in my billing period)
-CUC11 - Hierarchy definition
+
+##CUC11 - Hierarchy definition##
 
 As a user, I want to be able to define the hierarchy of my company, so charges are presented and accrued at different levels.
 
