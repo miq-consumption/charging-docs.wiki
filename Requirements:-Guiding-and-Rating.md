@@ -1,5 +1,5 @@
 #Guiding, Rating#
-##IUC8 - Associate rating to user / group##
+##GR1 - Associate rating to user / group##
 
 As an administrator, I need to be able to associate rates to a group of users. The associated rate is the only one applied to the group of users.
 
@@ -11,14 +11,15 @@ As an administrator, I need to be able to associate rates to a group of users. T
 
 * _Demo 4_. The administrator selects a group, tag or user id and associate a tariff to it. A message is shown if some of the groups/accounts has already a tariff associated to it.
 
-##IUC9 - Annually/Monthly/weekly/daily billing##
+##GR2 - Annually/Monthly/weekly/daily billing##
 
 As a system administrator I want to select how often the application generates bills (Annually, monthly, weekly, daily…)
 
 * _Demo 1_ - The administrator can select the bill frequency amongst different options. The bills are generated with the selected frequency.
 
 * _Demo 2_ - Each cycle for all configured users the accumulated charges are added to generate a bill. Billing time discounts are applied in this stage.
-##IUC10 - Billing time discounts##
+
+##GR3 - Billing time discounts##
 
 As a system administrator I want to apply discounts that will be applied to the bill and correctly displayed. The discounts may be applied to individual services or to the total cost.
 
@@ -26,7 +27,7 @@ As a system administrator I want to apply discounts that will be applied to the 
 
 Specifically business discounts, tiered discounts, rappels,  should be supported. Other discounts should be evaluated (like cross-product discounts)
 
-##IUC12 - Currency management##
+##GR4 - Currency management##
 
 As an administrator, I want different currencies to be defined in the system:
 
@@ -44,7 +45,7 @@ As a user, I want to be able to select the currency to be displayed in reports a
 
 * _Demo 2_ - The user can select the user currency to be displayed in the application. The currency translation is done accordingly to the currency exchange rate defined in the system. If the exchange rate is not defined, the charges are shown as two different rates applied, and not a sum of both of them.
 
-##IUC13 - Wholesale / retail##
+##GR5 - Wholesale / retail##
 
 In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), you need to be able to:
 
@@ -55,19 +56,19 @@ In situations where CF is used for public cloud rating, i.e (AWS using CF for ch
     Generate different non-legal invoices (one per customer)
 Wholesale user should be able to see their retail users bills to help them when a questions around billing is raised.
 
-##IUC15 - Rate definition##
+##GR6 - Rate definition##
 
 Rates can be defined using different characteristics:
 Rates can be positive or negative.
 Rate definition includes a minimum step.
 
-    - Flat rate: a rate is defined based on the following calculation:
+- Flat rate: a rate is defined based on the following calculation:
 
             Fixed + Variable*Time
 
         Variable is a modified version of any parameter of the service (resource, amount,etc)
 
-    - Tiered rate: the rate varies depending on an additional parameter. For instance:
+- Tiered rate: the rate varies depending on an additional parameter. For instance:
 
         Memory:
 
@@ -85,7 +86,7 @@ Rate definition includes a minimum step.
 
             1-4  vCPU=3.5€/month/cpu minium step full month
 
-        Accumulated elements:
+ - Accumulated elements:
 
             CPU tariff A when account has less or equal than X instances, tariff B when account has more than X instances. 
 
@@ -112,7 +113,7 @@ A rate can be applied at the same time to several paying parties:
 
     What do we do with VAS?
 
-All this rates should be supported:
+_All this rates should be supported:_
 
 https://aws.amazon.com/es/ec2/pricing/
 
@@ -120,22 +121,22 @@ https://cloud.google.com/compute/pricing
 
 http://azure.microsoft.com/en-us/pricing/
 
-##IUC16 - Being able to rate different levels##
+##GR7 - Being able to rate different levels##
 
 As an administrator, I want to be able to rate at different levels for any domain:
 
-    Envelope (i.e. what has been asked for in the request, CPU, etc)
+-    Envelope (i.e. what has been asked for in the request, CPU, etc)
 
-    Usage
+-    Usage
 
-    Service
+-    Service
 
-    Management
+-    Management
 
-    Containers
+-    Containers
 
-    Stacks
+-    Stacks
 
-    Additional services
+-    Additional services
 
 * _Demo 1_ - The user asks for a service in a new domain, where U&C is not configured. A tariff is applied to the envelope and only those options available are reflected.
