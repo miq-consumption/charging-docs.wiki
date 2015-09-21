@@ -6,6 +6,7 @@ It is also trying to reflect some views about what is a cloud, what is important
 
 All the contributions are welcome and appreciated... Please send your comments and changes and we will adopt them.
 
+Please have a look at https://trello.com/chargeback_in_cloudforms to see what we are currently developing.
 
 ***
 
