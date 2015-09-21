@@ -18,3 +18,6 @@ https://bugzilla.redhat.com/show_bug.cgi?id=1253583
 **Bug 1238288 - [RFE] Monthly Billing - Report to provide watermark vms per provider**
 https://bugzilla.redhat.com/show_bug.cgi?id=1238288
 
+
+**ManageIQ open discussion on charging**
+http://talk.manageiq.org/t/chargeback-open-discussion/440
