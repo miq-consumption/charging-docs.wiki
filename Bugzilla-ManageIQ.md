@@ -21,3 +21,12 @@ https://bugzilla.redhat.com/show_bug.cgi?id=1238288
 
 **ManageIQ open discussion on charging**
 http://talk.manageiq.org/t/chargeback-open-discussion/440
+
+**ManageIQ  chargeback reports by tags**
+http://talk.manageiq.org/t/chargeback-reports-by-tags/863/4
+
+**ManageIQ get chargeback details by API**
+http://talk.manageiq.org/t/how-to-get-a-charback-rate-details-through-api/933
+
+**ManageIQ Chargeback custom items and units**
+http://talk.manageiq.org/t/chargeback-custom-items-and-units/793/2
