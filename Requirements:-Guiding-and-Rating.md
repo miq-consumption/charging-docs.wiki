@@ -45,6 +45,8 @@ As a user, I want to be able to select the currency to be displayed in reports a
 
 * _Demo 2_ - The user can select the user currency to be displayed in the application. The currency translation is done accordingly to the currency exchange rate defined in the system. If the exchange rate is not defined, the charges are shown as two different rates applied, and not a sum of both of them.
 
+* _Demo 3_ - The user selects to be rated in EUR, tariffs are associated based on EUR. Either a tariff in EUR is selected for the user, or a chage rate is used to calculate rates from base currency.
+
 ##GR5 - Wholesale / retail##
 
 In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), you need to be able to:
@@ -140,3 +142,8 @@ As an administrator, I want to be able to rate at different levels for any domai
 -    Additional services
 
 * _Demo 1_ - The user asks for a service in a new domain, where U&C is not configured. A tariff is applied to the envelope and only those options available are reflected.
+
+##GR 8. Define acceptable currencies in the system##
+As an administrator, I want to be able to limit the number of currencies acceptable for the user to choose.
+
+* _Demo 1_ - The administrator sets up that USD, EUR, are acceptable in the system. When users select currencies, only USD and EUR are available to be chosen.
