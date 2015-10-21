@@ -162,3 +162,13 @@ As an administrator, I want to be able to charge based on minimum steps:
   * 3€/month, minimum step is one day
 
 Customer is rated for 2 days and 3 hours. In case 1 he would be charged 27h, in case 2 he would be charged 2 days.
+
+## GR 11. Copy rate tiers from another rate ##
+As an administrator, I want to reuse tiers from another definitions of rates. One I am creating a new rate, I want to be able to copy it from another one. 
+This is complementary to the existing functionality of copying a complete rate table.
+
+## GR12. Add rate definitions one by one ##
+Currently a user is able to see all the possible rates and assign a number to them (0 or a positive one). As an administrator, I want to be able to add rates as needed to a rate description.
+* _Demo 1_ - Adding rate information
+The rate table is empty, there is no definition of rates at all or show of what can be charged. As an administraor, I press a plus button and a new line is added. In that I define group, measurement type, etc and it appears in the definition.
+In this way, I can add new rating types without modifying the interface, and I can have a long list of possibilities without showing them all. It also helps me transition into wholesale/retail rates
