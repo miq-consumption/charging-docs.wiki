@@ -172,3 +172,10 @@ Currently a user is able to see all the possible rates and assign a number to th
 * _Demo 1_ - Adding rate information
 The rate table is empty, there is no definition of rates at all or show of what can be charged. As an administraor, I press a plus button and a new line is added. In that I define group, measurement type, etc and it appears in the definition.
 In this way, I can add new rating types without modifying the interface, and I can have a long list of possibilities without showing them all. It also helps me transition into wholesale/retail rates
+
+## GR13. Time constrained rates ##
+Currently rates are defined once and associated to a user. As an administraor, I want to define when rates are available:
+* _Demo 1_ - Example 1.
+A rate is defined from January 1st to December 31st, 2015. Another rate is defined for 2016. You use one rate or another depending on the start or end of the billing cycle.
+* _Demo 2_ - Example 2.
+The rate is defined from today up to forever (no end date). As an administrator, it is decided that rates will change in January first. I define a new rate time constrained and the system applies it in January 1st, with the start of the billing cycle.
