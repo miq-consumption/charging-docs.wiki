@@ -147,3 +147,18 @@ As an administrator, I want to be able to rate at different levels for any domai
 As an administrator, I want to be able to limit the number of currencies acceptable for the user to choose.
 
 * _Demo 1_ - The administrator sets up that USD, EUR, are acceptable in the system. When users select currencies, only USD and EUR are available to be chosen.
+
+##GR 9. Define rates based on contract length##
+As an administrator, I want to be able to specify tariffs that depend on the length of the contract:
+* _Demo 1_ - Example of tariffs:
+ * 4€/month if duration is less than 1 month
+ * 3.5 €/month if duration is between 1 month and 6 months
+ * 3 € if duration is longer than one year.
+
+## GR 10. Define minimum step for charging ##
+As an administrator, I want to be able to charge based on minimum steps:
+* _Demo 1_ - Example of tariffs
+  * 3€/month, minimum step is one hour
+  * 3€/month, minimum step is one day
+
+Customer is rated for 2 days and 3 hours. In case 1 he would be charged 27h, in case 2 he would be charged 2 days.
