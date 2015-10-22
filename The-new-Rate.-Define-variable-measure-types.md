@@ -30,4 +30,4 @@ A report with a rate __$0.02 daily per MHz__ on the entity Used CPU the applianc
 
 If we change the rate to __$0.02 daily per KHz__ the appliance generate the following report. In this report the cost of this resource was $829.07, where __$0.81 * 1024 = $829.44__
 
-![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445519272/Captura_de_pantalla_de_2015-10-16_14-46-50_bz3ox3.png)
+![](http://res.cloudinary.com/ddtbdqfq7/image/upload/q_100/v1445519272/Captura_de_pantalla_de_2015-10-16_14-46-50_bz3ox3.png)
