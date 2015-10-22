@@ -22,3 +22,12 @@ It showing the default units of the metrics:
 
 # New functionality
 This new functionality able to define (new, edit and copy) a rate with different measurement units:
+![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445518889/Captura_de_pantalla_de_2015-10-19_10-33-34_m08com.png)
+
+A report with a rate __$0.02 daily per MHz__ on the entity Used CPU the appliance generate the following report. In this report the cost of this resource was __$0.81__.
+![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445519013/Captura_de_pantalla_de_2015-10-16_14-38-31_w3eqig.png)
+
+
+If we change the rate to ___$0.02 daily per KHz__ the appliance generate the following report. In this report the cost of this resource was $829.07, where __$0.81 * 1024 = $829.44
+
+![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445519272/Captura_de_pantalla_de_2015-10-16_14-46-50_bz3ox3.png)
