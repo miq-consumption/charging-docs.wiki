@@ -42,6 +42,9 @@ List of the new features added:
 - Define new rates with variable measures:
 [[The-new-Rate.-Define-rates-with-variable-measures]]
 
+- Add new currencies to the rates:
+[[Currencies-management]]
+
 **References to bugzilla**
 
 [[Bugzilla-ManageIQ]]
