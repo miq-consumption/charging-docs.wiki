@@ -9,6 +9,7 @@ Currently, the system only has the dollar as its currency so, we have added a ne
 
 ### Implementation: ###
 New currency model has been created (chargeback_rate_detail_currency) with the different currencies established in the ISO 4217. 
+
 The currencies are in a yml file and they will be loaded when we seed the database.
 
 Every rate detail (chargeback_rate_detail) has a reference to these currencies in order to, the user can select and choose the currency what he want to use.
