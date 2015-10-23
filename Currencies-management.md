@@ -16,7 +16,7 @@ New currency model has been created (chargeback_rate_detail_currency) with the d
 
 * When the user add a new rate, he’ll can select the currency of his new rate.
 ![](http://res.cloudinary.com/tledesma/image/upload/v1445597930/image02.png)
-![](http://res.cloudinary.com/tledesma/image/upload/v1445597930/image03.png)
+![](http://res.cloudinary.com/tledesma/image/upload/v1445599513/image3.png)
 
 * Then, the user enters the values of the rates and click Add. 
 The information will be saved in the database with the new values of the currencies.
@@ -25,7 +25,7 @@ The information will be saved in the database with the new values of the currenc
 
 * The user will can edit the currency of rates already stored too.
 ![](http://res.cloudinary.com/tledesma/image/upload/v1445597930/image06.png)
-![](http://res.cloudinary.com/tledesma/image/upload/v1445597930/image07.png)
+![](http://res.cloudinary.com/tledesma/image/upload/v1445599513/image3.png)
 ![](http://res.cloudinary.com/tledesma/image/upload/v1445597931/image08.png)
 
 
