@@ -66,22 +66,23 @@ __Procedure 4.2. To Assign Chargeback Rates__
 
 1. Navigate to Cloud Intelligence → Chargeback.
 1. Click the Assignments accordion, and click either Compute or Storage.
-* Use Compute to assign a compute chargeback rate. You can assign chargeback rates to The Enterprise, Selected Clusters, Selected Infrastructure Providers, or Tagged VMs and Instances.
-* Use Storage to assign a storage chargeback rate. You can assign chargeback rates to The Enterprise, Selected Datastores, or Tagged Datastores
+   * Use Compute to assign a compute chargeback rate. You can assign chargeback rates to The Enterprise, Selected Clusters, Selected Infrastructure Providers, or Tagged VMs and Instances.
+   * Use Storage to assign a storage chargeback rate. You can assign chargeback rates to The Enterprise, Selected Datastores, or Tagged Datastores
 1. From the Basic Info area, use the Assign To list to select a type of assignee to assign the rate set to. The options displayed vary based on the type you selected.
 1. For each item to set, select the chargeback rate to use.
 1. Click Save.
 
+__Result:__
+The rate is assigned. The next time you generate a chargeback report, these values will be used.
 
+__NOTE__
+Note that when viewing chargeback, there is a rate for a virtual machine for the number of the CPUs. The chargeback for this parameter is calculated based on when the virtual machine is running. If the virtual machine is not running, then it is not charged for CPU allocation. 
 
-
-
-![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445518889/Captura_de_pantalla_de_2015-10-19_10-33-34_m08com.png)
+[## 4.1.4. Creating a Chargeback Report](https://access.redhat.com/documentation/en-US/Red_Hat_CloudForms/3.2/html/User_Guide/chap-Chargeback_and_Timelines.html#To_create_a_chargeback_report)
 
 A report with a rate __$0.02 daily per MHz__ on the entity Used CPU the appliance generate the following report. In this report the cost of this resource was __$0.81__.
-![](https://res.cloudinary.com/ddtbdqfq7/image/upload/v1445519013/Captura_de_pantalla_de_2015-10-16_14-38-31_w3eqig.png)
+![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1445612004/Captura_de_pantalla_de_2015-10-16_14-38-31_ppp36s.png)
 
+If the rate it is changed  to __$0.02 daily per KHz__ the appliance generate the following report. In this report the cost of this resource was $829.07, where __$0.81 * 1024 = $829.44__
 
-If we change the rate to __$0.02 daily per KHz__ the appliance generate the following report. In this report the cost of this resource was $829.07, where __$0.81 * 1024 = $829.44__
-
-![](http://res.cloudinary.com/ddtbdqfq7/image/upload/q_100/v1445519272/Captura_de_pantalla_de_2015-10-16_14-46-50_bz3ox3.png)
+![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1445612004/Captura_de_pantalla_de_2015-10-16_14-46-50_w1lgou.png)
