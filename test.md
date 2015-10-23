@@ -12,7 +12,7 @@
 
 The chargeback feature allows you to calculate monetary virtual machine charges based on owner or company tag. To use this feature you must be collecting capacity and utilization data. For information on server control settings and capacity & utilization collection settings, see [CloudForms Management Engine Settings and Operations Guide](https://access.redhat.com/documentation/en-US/Red_Hat_CloudForms/3.2/html/Settings_and_Operations_Guide/index.html)
 
-###4.1.1. Chargeback Rates
+### 4.1.1. Chargeback Rates
 ManageIQ Management Engine provides a default set of rates for calculating chargeback costs, but you can create your own set of computing and storage costs by navigating to Cloud Intelligence → Chargeback and clicking the Rates accordion.
 
 Chargeback costs are computed using a set formula based on hourly cost per unit and hourly usage. For example, calculating the Memory Used Cost in dollars ($) for a day can be expressed in the following ways:
@@ -50,7 +50,8 @@ __Procedure 4.1. To Create Chargeback Rates__
 
 1. Navigate to Cloud Intelligence → Chargeback.
 1. Click the Rates accordion and select either Compute or Storage.
-1. * Use Compute to set chargeback rates for CPU, disk I/O, memory, network I/O, and fixed items.
+1. 
+   * Use Compute to set chargeback rates for CPU, disk I/O, memory, network I/O, and fixed items.
    * Use Storage to set chargeback rates for fixed and storage items.
 1. Click   (Configuration),   (Add a new Chargeback Rate) to create a new chargeback rate.
 1. Type in a Description for the chargeback rate.
@@ -65,8 +66,8 @@ __Procedure 4.2. To Assign Chargeback Rates__
 
 1. Navigate to Cloud Intelligence → Chargeback.
 1. Click the Assignments accordion, and click either Compute or Storage.
-1. Use Compute to assign a compute chargeback rate. You can assign chargeback rates to The Enterprise, Selected Clusters, Selected Infrastructure Providers, or Tagged VMs and Instances.
-1. Use Storage to assign a storage chargeback rate. You can assign chargeback rates to The Enterprise, Selected Datastores, or Tagged Datastores
+* Use Compute to assign a compute chargeback rate. You can assign chargeback rates to The Enterprise, Selected Clusters, Selected Infrastructure Providers, or Tagged VMs and Instances.
+* Use Storage to assign a storage chargeback rate. You can assign chargeback rates to The Enterprise, Selected Datastores, or Tagged Datastores
 1. From the Basic Info area, use the Assign To list to select a type of assignee to assign the rate set to. The options displayed vary based on the type you selected.
 1. For each item to set, select the chargeback rate to use.
 1. Click Save.
