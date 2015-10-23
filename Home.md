@@ -35,6 +35,13 @@ Getting the information to the customer (or to an external rating engine):
 Other requirements:
 [[Requirements:-Other]]
 
+**New features:**
+
+List of the new features added:
+
+- Define new rates with variable measures:
+[[The-new-Rate.-Define-rates-with-variable-measures]]
+
 **References to bugzilla**
 
 [[Bugzilla-ManageIQ]]
