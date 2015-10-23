@@ -28,10 +28,35 @@ With this new functionality is possible to define (new, edit and copy) a rate se
 
 ##Example 4.1. Memory Used Cost
 
-In a scenario where 9.29 GB of memory is used in a day with the chargeback rate set at one dollar ($1) per megabyte per day, the Memory Used Cost would be $396.42.
+In a scenario where 9.29 GB of memory is used in a day with the chargeback rate set at 0,0098 dollar ($) per megabyte per day, the Memory Used Cost would be $38,84.
 * 9.29 GB = 9514.08 MB
-* 9514.08 MB *  (per MB per day) = 514.08
-* 514.08 / 24 = 96.42 Memory Used Cost
+* 9514.08 MB *  (0,0098 per MB per day) = 932,379
+* 932,379 / 24 = 38,84 Memory Used Cost
+
+In the same scenario where 9.29 GB of memory is used in a day but with the chargeback rate set at ten dollar ($10) per gigabyte per day, the Memory Used Cost would be $38,84.
+
+* 9.29 GB = 9514.08 MB
+* 9514.08 MB * (10 per GB per day)
+* 9514.08 MB * (10/1024 per MB per day) = 932,379
+* 932,379 / 24 = 38,84 Memory Used Cost
+
+In this case is easer for a user to define a rate by GB. ManageIQ Management Engine is responsible for performing the corresponding numerics transformations.
+
+## 4.1.2. Creating Chargeback Rates
+
+ManageIQ Management Engine allows you to create your own set of computing and storage costs.
+
+__Procedure 4.1. To Create Chargeback Rates_
+
+1. Navigate to Cloud Intelligence → Chargeback.
+1. Click the Rates accordion and select either Compute or Storage.
+1. Use Compute to set chargeback rates for CPU, disk I/O, memory, network I/O, and fixed items.
+1. Use Storage to set chargeback rates for fixed and storage items.
+1. Click   (Configuration),   (Add a new Chargeback Rate) to create a new chargeback rate.
+1. Type in a Description for the chargeback rate.
+1. For each item that you want to set, type in a rate and select a time option.
+1. Click Add.
+
 
 
 
