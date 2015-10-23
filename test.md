@@ -78,7 +78,7 @@ The rate is assigned. The next time you generate a chargeback report, these valu
 __NOTE__
 Note that when viewing chargeback, there is a rate for a virtual machine for the number of the CPUs. The chargeback for this parameter is calculated based on when the virtual machine is running. If the virtual machine is not running, then it is not charged for CPU allocation. 
 
-## 4.1.4. Creating a Chargeback Report](https://access.redhat.com/documentation/en-US/Red_Hat_CloudForms/3.2/html/User_Guide/chap-Chargeback_and_Timelines.html#To_create_a_chargeback_report)
+[##4.1.4. Creating a Chargeback Report](https://access.redhat.com/documentation/en-US/Red_Hat_CloudForms/3.2/html/User_Guide/chap-Chargeback_and_Timelines.html#To_create_a_chargeback_report)
 
 A report with a rate __$0.02 daily per MHz__ on the entity Used CPU the appliance generate the following report. In this report the cost of this resource was __$0.81__.
 ![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1445612004/Captura_de_pantalla_de_2015-10-16_14-38-31_ppp36s.png)
