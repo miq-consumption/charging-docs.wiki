@@ -182,7 +182,12 @@ The rate is defined from today up to forever (no end date). As an administrator,
 
 
 ## GR 14. Currencies in rates ##
-As a user, I want to be able to create, edit and save rates in different currencies. To that end, it's necessary define and add new currencies to the system.
+As a user, I want to be able to create, edit and save rates in different currencies. To that end, it will be necessary define and add new currencies to the system.
 * _Demo 1_ - Example 1.
 The user choose "Euros" how its default currency. In this case, the user can introduce the value of his rates in this currency and he doesn't have to do the currency conversion.
 
+
+## GR 15. Add a new currency column ##
+When the user modify the default currency, a new column with currency selected will be showed.
+* _Demo 1_ - Example 1.
+The system has "Dollars" how its default currency and the user want to change it. In this case, the user will select the new currency and "Currency" column will be changed. Now, it will show the new currency selected by the user.
