@@ -179,3 +179,10 @@ Currently rates are defined once and associated to a user. As an administraor, I
 A rate is defined from January 1st to December 31st, 2015. Another rate is defined for 2016. You use one rate or another depending on the start or end of the billing cycle.
 * _Demo 2_ - Example 2.
 The rate is defined from today up to forever (no end date). As an administrator, it is decided that rates will change in January first. I define a new rate time constrained and the system applies it in January 1st, with the start of the billing cycle.
+
+
+## GR 14. Currencies in rates ##
+As a user, I want to be able to create, edit and save rates in different currencies. To that end, it's necessary define and add new currencies to the system.
+* _Demo 1_ - Example 1.
+The user choose "Euros" how its default currency. In this case, the user can introduce the value of his rates in this currency and he doesn't have to do the currency conversion.
+
