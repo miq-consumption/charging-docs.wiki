@@ -196,7 +196,7 @@ The system has "Dollars" how its default currency and the user want to change it
 ## GR 16. Edit the rates view ##
 Show the rates in a different way, more clear and easy to understand. For instance:
 
-       - Now a rate is showed in this way:
+       - Now, a rate is showed in this way:
            
              * Description:   Used CPU 	
 
