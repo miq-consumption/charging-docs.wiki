@@ -194,14 +194,20 @@ The system has "Dollars" how its default currency and the user want to change it
 
 
 ## GR 16. Edit the rates view ##
-Show the rates in a different way, more clear and easy to understand.
-* _Demo 1_ - Example 1.
-Now a rate is showed in this way:
- - Description:   Used CPU 	
- - Rate:      0.02 $ [USD] 	
- - Per time:         daily 	
- - Per unit:           MHz 
+Show the rates in a different way, more clear and easy to understand. For instance:
 
-New format:
- - Description:   Used CPU 	
- - Rate:     0.02$/Day/MHz 	
+        Now a rate is showed in this way:
+           
+              Description:   Used CPU 	
+
+              Rate:      0.02 $ [USD] 	
+
+              Per time:         daily 	
+
+              Per unit:           MHz 
+
+       New format:
+
+              Description:   Used CPU 	
+
+              Rate:     0.02$/Day/MHz 	
