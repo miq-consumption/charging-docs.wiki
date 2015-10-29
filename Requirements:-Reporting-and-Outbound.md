@@ -91,6 +91,25 @@ Customer would like the ability to have a chargeback reports calculate multiple 
 *_Demo 1_. As a user, I want to be able to tag by different tags and sum up the rates. For instance, I could charge by storage and CPU at the same time
 *_Demo 2_. As a user, I want to be able to define different storage tiers and get a report for all the tiers together as a single report
 
+##CUC17. Currency in reports##
+
+If the user choose a different currency in the rates, reports must be showed in this new currency. For instance: 
+  - An user select "Pounds" how the default currency and define these rates:
+
+        * Allocated CPU Count		0 £ [GBP]		daily		Cpu
+        * Used CPU	         		0.02 £ [GBP]	weekly		MHz
+        * Used Disk I/O		        0.005 £ [GBP]	hourly		KBps
+
+  - Report should show the cost in this currency too:
+
+        * CPU Total Cost		£2.18	
+        * CPU Total				3 GHz	
+        * CPU Used Cost			£2.18	
+        * CPU Used				3 GHz	
+        * Disk I/O Used Cost	£0.00
+        * Disk I/O Used			0 KBps
+
+
 ##NUC1 - Choose export format##
 
 As a system administrator, I can select the output format of the files to be exported.
