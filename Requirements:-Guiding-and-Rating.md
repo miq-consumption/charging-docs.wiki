@@ -211,3 +211,12 @@ Show the rates in a different way, more clear and easy to understand. For instan
              * Description:   Used CPU 	
 
              * Rate:     0.02$/Day/MHz 	
+
+
+## GR 16. Currencies for each rate ##
+The user will be able to choose the currency of each rate defined. 
+This feature allow don't have to do the currency conversion of the rate by the user, if this rate is in other currency. For instance: 
+
+       * Allocated CPU Count: 	  0 $ [USD]
+       * Used CPU: 	           0.02 € [EUR] 	
+       * Used Disk I/O:   	  0.005 $ [USD]
