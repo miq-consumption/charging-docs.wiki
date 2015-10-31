@@ -2,6 +2,9 @@
 
 
 ##Sprint 3##
+Worked on chargebak use cases. We needed to refactor several elements.
+Got a pull request introduced
+Last opportunity to get code into the Capablanca release.
 
 ##Sprint 2##
 Started to work in the use cases.
