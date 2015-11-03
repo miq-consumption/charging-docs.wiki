@@ -85,8 +85,10 @@ _Mockup:_
 ![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1446564371/AssigmentsTabs_arya6f.png)
 
 This use case has the problem that the current mechanism to create a report based on Chargeback, columns are chosen to show in the report. If any of these user-defined columns are not as rate_detail in the rate, will not find that metric in the rate and should give errors.
+
 __Temporal Solution:__
 The rate details that dont are define in the rate are recorded on BD with rate = 0
+
 __Final Solution:__
 See the
 
