@@ -71,3 +71,17 @@ For instance:
 I want to be able to measure in MB, and I relate that to KB and B.
 I can also measure in MiB, KiB.
 * _Demo 1_ - The user can modify the measurement units yaml file graphically
+
+##IUC11. Selectable metrics for a rate
+At present, the CF rate has a predefined rate metrics in a table way. This use case pretend that the admin can choose the metrics that he want in the CF rate:
+* _Demo 1_ -. A compute rate is defined with Allocated CPU Metrics and DiskIO metric.
+
+_Mockup:_
+![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1446564408/VariableMetricsVersion2_hapw2l.png)
+
+This transformation in a rate view, entails to modify the assignment tabs because now it need to show the assignment, taking account the levels selected in a rate.
+
+_Mockup:_
+![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1446564371/AssigmentsTabs_arya6f.png)
+
+*__This use case will be continuing to study because in the current mechanism to create a report based on Chargeback columns are chosen to show in the report. If any of these user-defined columns are not as rate_detail in the rate, will not find that metric in the rate and should give errors__
