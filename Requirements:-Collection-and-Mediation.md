@@ -94,4 +94,4 @@ See the IUC12 use case
 
 ##IUC12. Selectable columns for a rate
 In a report based on Chargeback the columns that are shown must be the same that are selected on a rate
-* _Demo 1_ - A compute rate is defined with Allocated CPU Metrics and DiskIO metric. This columns are the only that the chargeback report show
+* _Demo 1_ - A compute rate is defined with Allocated CPU Metrics and DiskIO metric. This columns are the only that the chargeback report show for select
