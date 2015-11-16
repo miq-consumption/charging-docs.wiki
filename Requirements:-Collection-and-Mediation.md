@@ -88,7 +88,7 @@ __Final Solution:__
 See the IUC12 use case
 
 __This use case are divided__
-###IUC12.1
+###IUC11.1
 First of all we will change the rate view to show one rate that group the compute metrics and the storage metrics. It is maintained the actual allocation metrics process. This implies changes in the accordion and the rate view.
 
 ##IUC12. Selectable columns for a rate
