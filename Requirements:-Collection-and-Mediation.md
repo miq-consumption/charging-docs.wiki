@@ -89,7 +89,7 @@ See the IUC12 use case
 
 __This use case are divided__
 ###IUC11.1
-First of all we will change the rate view to show one rate that group the compute metrics and the storage metrics. It is maintained the actual allocation metrics process. This implies changes in the accordion and the rate view.
+First of all we will change the rate view to show one rate that groups the compute metrics and the storage metrics. It is maintained the actual allocation metrics process. This implies changes in the accordion and the rate view.
 
 ##IUC12. Selectable columns for a rate
 In a report based on Chargeback the columns that are shown must be the same that are selected on a rate
