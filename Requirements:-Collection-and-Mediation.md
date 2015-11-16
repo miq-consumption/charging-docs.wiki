@@ -79,11 +79,6 @@ At present, the CF rate has a predefined rate metrics in a table way. This use c
 _Mockup:_
 ![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1446564408/VariableMetricsVersion2_hapw2l.png)
 
-This transformation in a rate view, entails to modify the assignment tabs because now it need to show the assignment, taking account the levels selected in a rate.
-
-_Mockup:_
-![](http://res.cloudinary.com/ddtbdqfq7/image/upload/v1446564371/AssigmentsTabs_arya6f.png)
-
 This use case has the problem that the current mechanism to create a report based on Chargeback, columns are chosen to show in the report. If any of these user-defined columns are not as rate_detail in the rate, will not find that metric in the rate and should give errors.
 
 __Temporal Solution:__
@@ -91,6 +86,10 @@ The rate details that dont are define in the rate are recorded on BD with rate =
 
 __Final Solution:__
 See the IUC12 use case
+
+__This use case are divided__
+###IUC12.1
+First of all we will change the rate view to show one rate that group the compute metrics and the storage metrics. It is maintained the actual allocation metrics process. This implies changes in the accordion and the rate view.
 
 ##IUC12. Selectable columns for a rate
 In a report based on Chargeback the columns that are shown must be the same that are selected on a rate
