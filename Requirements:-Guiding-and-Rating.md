@@ -1,7 +1,8 @@
 #Guiding, Rating#
 ##GR1 - Associate rating to user / group##
 
-As an administrator, I need to be able to associate rates to a group of users. The associated rate is the only one applied to the group of users.
+As an administrator, I need to be able to associate rates to a group. I have created before a selection of rates that need to be associated to users.
+The associated rate is the only one applied to the group of users, although several a single item (i.e. a VM or a service) can be charged several times in different groups.
 
 * _Demo 1_ - The administrator associates a defined rate to a group of users. This rate is applied to all the users in the group (Including groups with only one member).
 
@@ -49,14 +50,14 @@ As a user, I want to be able to select the currency to be displayed in reports a
 
 ##GR5 - Wholesale / retail##
 
-In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), you need to be able to:
+In situations where CF is used for public cloud rating, i.e (AWS using CF for charging their customers), an administrator needs to be able to:
 
     Create two different rate plans/tariffs/discounts (wholesale + retail)
     Assign different rates planes to different users
     Create two rate tables / one per user. Each one will reflect the costs and income of the user (wholesale/retail)
     Create two bills / show two reports
     Generate different non-legal invoices (one per customer)
-Wholesale user should be able to see their retail users bills to help them when a questions around billing is raised.
+Wholesale user should be able to see their retail users bills to help them when a questions around billing is raised. See Tenant for that
 
 ##GR6 - Rate definition##
 
@@ -220,3 +221,26 @@ This feature allow don't have to do the currency conversion of the rate by the u
        * Allocated CPU Count: 	  0 $ [USD]
        * Used CPU: 	           0.02 € [EUR] 	
        * Used Disk I/O:   	  0.005 $ [USD]
+
+## GR 18. Costs calculation ##
+As an administrator, I want to be able to associate costs to different elements on the appliance.
+1. To hardware elements. Both cloud and virtual infrastructure
+2. To services
+3. To configuration elements
+4. To tags (i.e. if tagged as "manages" add a cost).
+5. License/subscription costs
+
+
+Costs can be calculated as follows:
+- Fixed + Variable cost
+- Percentage increase
+
+Costs are accrued as:
+- Amount per element (i.e 5+3u €/month)
+- Amount per group of elements (i.e. satellite management is 50 €/month)
+- Amount per physical supporting element (i.e. 1.000€ per pair of sockets per year).
+
+## GR19. Costs distribution ##
+As a user and administrator, I want to be able to see costs associated to different levels. Costs will sum up all the associated costs:
+- If the costs is per element it will be possible to see costs grouped (i.e. all VM owned by a group).
+- If the costs are per group or per physical element, it will be possible to know which costs will be associated with which element (i.e. 1000€/month/year unlimited VM will show the exact amount accrued for each VM calculating the yearly mean)
