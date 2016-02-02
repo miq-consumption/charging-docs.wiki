@@ -1,12 +1,12 @@
 ___Welcome to the charging-docs wiki!___
 
 
-This is a wiki to gather requirements and information about the cloud, and implement them on ManageIQ.
-It is also trying to reflect some views about what is a cloud, what is important in a cloud environment, and distinctive, and thus differentiate from other implementations.
+This is a wiki to gather requirements and information about chargeback as they are implemented in ManageIQ.
+It is also trying to reflect some views about what a cloud is, what is important and distinctive in a cloud environment, and thus differentiate from other implementations.
 
-All the contributions are welcome and appreciated... Please send your comments and changes and we will adopt them.
+All contributions are welcome and appreciated... Please send your comments and changes and we will adopt them.
 
-Please have a look at https://trello.com/chargeback_in_cloudforms to see what we are currently developing.
+Please have a look at https://trello.com/chargeback_in_cloudforms to see what we are currently developing. Note that we are moving to Taiga https://tree.taiga.io/project/sergioocon-charging-in-manageiq/
 
 ***
 
@@ -38,3 +38,8 @@ Other requirements:
 **References to bugzilla**
 
 [[Bugzilla-ManageIQ]]
+
+**Blog**
+
+Keep up to date on the wider project, in our blog:
+[http://restoconstante.blogspot.com/](http://restoconstante.blogspot.com/)
