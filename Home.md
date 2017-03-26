@@ -6,7 +6,7 @@ It is also trying to reflect some views about what a cloud is, what is important
 
 All contributions are welcome and appreciated... Please send your comments and changes and we will adopt them.
 
-Please have a look at https://trello.com/chargeback_in_cloudforms to see what we are currently developing. Note that we are moving to Taiga https://tree.taiga.io/project/sergioocon-charging-in-manageiq/
+Please have a look at https://www.pivotaltracker.com/n/projects/1958459 to see what we are currently developing. 
 
 ***
 
