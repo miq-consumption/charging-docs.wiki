@@ -2,7 +2,8 @@
 
 
 ## Entities
-
+![](images/Showback_model.png)
+![Imagen](images/Showback_model.png)
 
 ### Entitites
 All the event in the system are related to an parent entity that generates the measures.
