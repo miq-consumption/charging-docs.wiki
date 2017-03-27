@@ -2,7 +2,8 @@
 
 
 ## Entities
-![Overall model](images/Showback_model.png)=250x
+![Overall model](images/Showback_model.png)<!-- .element height="50%" width="50%" -->
+
 
 ### Entitites
 All the event in the system are related to an parent entity that generates the measures.
