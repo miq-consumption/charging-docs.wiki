@@ -2,7 +2,7 @@
 
 
 ## Entities
-![Overall model](images/Showback_model.png)
+![Overall model](images/Showback_model.png =250x)
 
 ### Entitites
 All the event in the system are related to an parent entity that generates the measures.
@@ -37,9 +37,9 @@ It is possible to define different calculations for the same event type, all of 
 
 Calculation:
 
-- Occurrence. The cost is calucated based on a boolean: is either present or not
+- Occurrence. The cost is calculated based on a boolean: is either present or not
 - Duration. The cost is calculated based on the duration of the event (start_time - end_time)
-- Value. The cost is calculated based on the value of an accumulator
+- Quantity. The cost is calculated based on the value of an accumulator
 
 ### Bucket
 Buckets accumulates events. It associates a charge to the event
